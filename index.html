@@ -1,0 +1,164 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=theme-color content="#fff9ec"><title>Admit Two · Movies &amp; TV</title>
+<meta name="description" content="Connect two stars through movies and TV. Play the daily puzzle or challenge a friend to find a shorter route.">
+<meta name="application-name" content="Admit Two">
+<meta name="apple-mobile-web-app-title" content="Admit Two">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Admit Two">
+<meta property="og:title" content="Admit Two · Movies &amp; TV">
+<meta property="og:description" content="How few connections can you make between two stars? Play the daily puzzle or pick your own pair.">
+<meta property="og:url" content="https://bksrohan.github.io/admit-two/">
+<meta property="og:image" content="https://bksrohan.github.io/admit-two/admit-two-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Admit Two cinema ticket. Connect the stars through movies and TV.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Admit Two · Movies &amp; TV">
+<meta name="twitter:description" content="How few connections can you make between two stars?">
+<meta name="twitter:image" content="https://bksrohan.github.io/admit-two/admit-two-share.png">
+<meta name="twitter:image:alt" content="Admit Two cinema ticket. Connect the stars through movies and TV.">
+<style>
+*{box-sizing:border-box}body{--ink:#191814;--paper:#fff9ec;--red:#ff553c;background:radial-gradient(#76440016 .9px,transparent 1px) 0 0/15px 15px,var(--paper);color:var(--ink);margin:0;font:16px Arial,sans-serif;min-height:100svh;padding-bottom:env(safe-area-inset-bottom)}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:none;background:none;font-weight:700;min-height:44px;padding:8px 13px;display:inline-flex;gap:8px;align-items:center;justify-content:center;border-radius:12px}button:disabled{opacity:.38;cursor:default}@media(hover:hover){button:enabled:hover:not([aria-pressed=true]){background:#19181410}}button:active{translate:0 1px}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header{background:var(--paper);border-bottom:2px solid;display:flex;align-items:center;padding:14px max(4vw,(100vw - 1080px)/2);gap:10px}
+.logo{margin-right:auto;display:block;width:clamp(88px,25vw,114px);height:auto}
+header button,.box{border:2px solid;background:var(--paper);box-shadow:2px 2px var(--ink)}
+main{margin:auto;width:min(94%,640px);text-align:center;padding:clamp(22px,4.5vh,56px) 0 32px}
+nav{display:inline-flex;border:2px solid;border-radius:30px;background:var(--paper);padding:4px}
+nav button{min-width:136px;border-radius:25px;font-size:15px}
+nav button[aria-pressed=true]{background:var(--ink);color:white}
+h1{font-size:clamp(32px,6.3vw,56px);letter-spacing:-.045em;margin:24px 0 0;font-weight:1000;-webkit-text-stroke:.006em;line-height:1.04}
+.stage{display:flex;align-items:center;justify-content:center;margin:46px auto 34px;width:97%;position:relative}
+.card{position:relative;width:34%;border:2.5px solid;border-radius:16px;box-shadow:4px 5px;background:#fffef8;transform:rotate(-5deg);padding:8px 8px 0}
+.card:last-child{transform:rotate(5deg)}
+.face{border:2px solid;border-radius:9px;overflow:hidden;display:grid;aspect-ratio:1;background:#ffda49}
+.card:last-child .face{background:#74e1dd}
+.card .face[data-preset="fab"]{background:white}
+.portrait,.fixedPhoto{position:relative;display:grid;place-items:center;font-weight:1000;font-size:clamp(30px,9vw,58px);letter-spacing:-.05em}
+
+.fixedPhoto img,.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:grayscale(1)}
+.name{font-size:clamp(14px,3.5vw,21px);display:flex;align-items:center;justify-content:center;font-weight:900;letter-spacing:-.04em;min-height:2.25em;line-height:1.05;padding:4px 0}
+.tag{position:absolute;left:50%;transform:translateX(-50%);top:-15px;font-weight:900;letter-spacing:1.4px;font-size:13px;border:2px solid;border-radius:7px;padding:5px 14px;background:#ffda49}
+.card:last-child .tag{background:#74e1dd}
+.bridge{width:28%;display:grid;justify-items:center;gap:12px}
+.bridge svg{width:100%;height:auto;overflow:visible}
+#count{font-weight:bold;font-size:14px}
+.chain{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:14px}
+.chain span{padding:7px 11px;border:1.5px solid;border-radius:8px;background:#fff;font-size:14px;font-weight:bold}.chain span:nth-child(even){background:#ffe38a}
+h2{font-size:22px;letter-spacing:-.7px;margin:0 0 15px;font-weight:800}
+#play{max-width:540px;margin:auto}
+.search{display:flex;align-items:center;background:white;border:2px solid;border-radius:15px;box-shadow:3px 4px;padding:6px 7px 6px 16px;gap:10px}
+input{min-width:0;flex:1;border:none;outline:none;background:none;font-size:17px;height:44px}
+.search:focus-within{outline:3px solid #ffac94;outline-offset:4px}
+button.primary{background:var(--red);border:2px solid var(--ink);color:var(--ink)}button.primary:hover{background:#ff755c}
+.actions{display:flex;justify-content:space-between;align-items:center;margin:16px auto 0}
+.actions button{font-size:15px}
+#results:not(:empty){margin-bottom:12px;border:2px solid;border-radius:14px;background:white;overflow:auto;max-height:35svh;max-height:35dvh;overscroll-behavior:contain}
+#results button{width:100%;justify-content:start;text-align:left;border-radius:0;border-bottom:1px solid #ddd;padding:14px}
+#results button:hover{background:#ffedaf}
+#results p{margin:0;padding:12px;line-height:1.4}#message:not(:empty){margin:14px auto 0;line-height:1.4;padding:10px;background:#ffe9ad;border-radius:9px}
+dialog{max-width:min(92%,440px);padding:24px;border:2px solid;border-radius:18px;color:inherit;background:var(--paper);box-shadow:5px 5px;line-height:1.5}dialog::backdrop{background:#19181488}dialog h2{padding-right:40px}dialog>button:first-child{position:absolute;right:9px;top:9px;font-size:25px}
+select{width:100%;padding:12px;font:inherit;border-radius:10px;background:white;color:inherit;margin:4px 0 15px}
+@media(max-width:580px){header{gap:8px;padding:11px 4%}header button{padding:8px;width:44px}header button span{display:none}.card{width:35%;padding:5px 5px 0;border-radius:12px;box-shadow:3px 4px}.bridge{width:30%;gap:6px}.tag{font-size:12px;padding:4px 9px}.stage{margin:39px auto 26px}.actions button{font-size:14px;padding:6px;gap:5px}.search{padding-left:10px;gap:6px}.search button{font-size:14px;padding:7px}h2{font-size:19px}#play{width:97%}input{font-size:16px}#count{font-size:13px}h1{font-size:9.4vw}}
+@media(max-height:690px){main{padding-top:16px}h1{margin-top:15px}.stage{max-width:390px;margin:32px auto 20px}}
+#goal:not(:empty){margin:12px auto 0;line-height:1.4;max-width:430px;text-wrap:balance}
+nav button{min-width:0;padding:8px 20px}
+main.special h1{font-size:clamp(24px,4.6vw,43px)}
+#next{margin-top:18px}
+@media(max-width:580px){
+ nav{width:100%;max-width:400px;justify-content:space-around}
+ nav button{font-size:14px;flex:1 auto;padding:6px 3px;gap:4px}
+ nav button svg{display:none}
+ main.special h1{font-size:7.2vw}
+ main.kevin h1{font-size:6.55vw}
+ #goal{font-size:15px}
+ .special .stage{margin-top:30px}
+}
+#comparison{margin:16px auto 0;border:2px solid;border-radius:14px;background:#daf6f1;padding:16px 10px}
+#comparison .chain{margin:0}
+.chain span{align-content:center;max-width:100%;overflow-wrap:anywhere}
+button[hidden]{display:none!important}
+#reshuffle{margin-top:12px}
+dialog{max-height:85dvh;overflow:auto;overscroll-behavior:contain;padding:20px}
+dialog h2{margin-bottom:12px}
+.guide{line-height:1.4}
+.guide ol{margin:0 0 14px;padding-left:23px}
+.guide li{padding-left:3px;margin-bottom:7px}
+.guide li::marker{font-weight:bold}
+.guide .chain{align-items:center;flex-wrap:nowrap}
+.guide .chain span{padding:6px;text-align:center;line-height:1.2}
+.guide details{border-top:1px solid #19181440}
+.guide summary{font-weight:bold;padding:12px 0;cursor:pointer}
+.guide p{margin:0 0 10px}
+.guide small{display:block;font-size:14px;margin-top:8px}
+#custom{margin:12px 6px 0 0}
+#custom,#next,#reshuffle{vertical-align:middle}
+.choose{width:min(340px,74vw)}
+.choose label{display:block;font-weight:700;margin-top:12px}
+.choose input{display:block;width:100%;border:2px solid;border-radius:10px;margin:5px 0;padding:0 10px;font-weight:400}
+.matches{max-height:23dvh;overflow:auto}
+.matches button{width:100%;justify-content:start;text-align:left}
+.matches button:hover{background:#ffe38a}
+.choose p{font-size:15px;margin:10px 0}
+.choose .primary{width:100%;margin-top:10px}
+.tvBadge{background:#74e1dd;border:1px solid;border-radius:5px;font-size:12px;padding:2px 5px;margin-left:auto}
+.chain span.tv{background:#a4ede6}
+.chain small{display:block;margin-top:2px;font-size:12px;font-weight:500}
+.cue{position:relative}
+#promptText.stamp{
+ display:flex;align-items:center;justify-content:center;gap:.5em;width:fit-content;
+ margin:18px auto 20px;padding:.32em .66em;border:4px double currentColor;border-radius:8px;
+ background:var(--accent);color:var(--ink);text-transform:uppercase;
+ letter-spacing:.045em;transform:rotate(-3deg);font-size:clamp(18px,5vw,24px)
+}
+.stamp:before,.stamp:after{content:"";display:block;width:.8em;height:.8em;background:currentColor;
+ clip-path:polygon(50% 0,61% 36%,100% 36%,69% 59%,80% 98%,50% 74%,20% 98%,31% 59%,0 36%,39% 36%)}
+#burst:empty{display:none}
+#burst{position:absolute;inset:-220px 0 -82px;overflow:hidden;pointer-events:none;z-index:3}
+#burst i{position:absolute;top:calc(50% + 69px);width:7px;height:12px;border-radius:2px}
+#burst i:nth-child(3n){width:15px;height:15px;clip-path:polygon(50% 0,63% 36%,100% 50%,63% 64%,50% 100%,37% 64%,0 50%,37% 36%)}
+@media(prefers-reduced-motion:reduce){#burst{display:none}}
+body{--accent:#ffda49}
+.setup{display:flex;gap:10px;justify-content:center}
+.setup #custom,.setup #reshuffle{margin:14px 0 0}
+.setup:has(button:not([hidden]))+.stage{margin-top:34px}
+#count{white-space:pre-line;line-height:1.15;max-width:100%;letter-spacing:-.3px}
+.movieBadge,.tvBadge{border:1px solid;border-radius:5px;font-size:12px;padding:2px 5px;margin-left:auto;flex:none}
+.movieBadge{background:#ffe38a}
+#choices{white-space:nowrap}
+@media(max-width:580px){
+ main{padding-top:20px}
+ h1{margin-top:18px}
+ #goal:not(:empty){margin-top:8px}
+ #count{font-size:clamp(11px,3.1vw,14px);max-width:7em}
+ .bridge{min-width:0}
+ #choices{line-height:1.05;font-size:14px;gap:5px}
+ .setup button{padding:7px 10px;font-size:14px;gap:5px}
+ .name{overflow-wrap:anywhere}
+}
+@media(max-width:365px){
+ #choices svg{display:none}
+ .actions button{font-size:13px}
+ .tag{letter-spacing:.7px;white-space:nowrap}
+}
+.tag{white-space:nowrap}
+#episodeForm{display:grid;gap:15px}#episodeForm input{width:5em;padding:8px;border:2px solid;border-radius:8px;font:inherit}#episodeForm button{padding:12px;border-radius:10px}#results{overflow-wrap:anywhere}.fixedPhoto{overflow:hidden}.fixedPhoto img{object-position:left center;filter:grayscale(1) blur(.4px)}.face[data-preset="bacon"] .fixedPhoto img{object-position:right center}</style>
+<header><img class="logo" src="admit-two.svg" alt="Admit Two" width="114" height="85"><button id=stats aria-label=Statistics data-icon=stats><span>Stats</span></button><button id=help aria-label="How to play" data-icon=help><span>How to play</span></button></header>
+<main><nav><button id=daily data-icon=calendar>Daily</button><button id=free data-icon=dice>Free Play</button><button id=fab data-icon=fab aria-label="Fab Four Connections">Fab Four</button><button id=bacon data-icon=bacon aria-label="Six Degrees of Kevin Bacon">Bacon</button></nav>
+<h1><span id=title>Daily</span><span style="color:var(--red)">.</span></h1><div id=goal></div>
+<div class=setup><button hidden id=custom data-icon=star class=box>Choose stars</button> <button hidden id=reshuffle class=box data-icon=reshuffle>Reshuffle</button></div>
+<div class=stage><div class=card><div class=tag id=firstTag>STAR 1</div><div class=face></div><div class=name></div></div>
+<div class=bridge><svg viewBox="0 0 174 80" aria-hidden=true><path stroke-dasharray="6 7" stroke-width="3" d="M0 44Q40 13 87 40T174 40"/><circle cx="87" cy="40" r="28" fill="#ff553c" stroke-width="2.7"/><g stroke-width="3.7" transform="translate(87 40) rotate(-39)"><path d="M-4-7H-10a7 7 0 0 0 0 14H-4M4-7H10a7 7 0 0 1 0 14H4M-8 0H8"/></g><path fill="currentColor" d="M38 0q1 10 10 11-9 1-10 11-1-10-10-11Q37 10 38 0M134 3q1 6 7 7-6 1-7 7-1-6-7-7 6-1 7-7M36 60q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8"/></svg><div id=count></div></div>
+<div class=card><div class=tag id=lastTag>STAR 2</div><div class=face></div><div class=name></div></div></div>
+<div id=play><h2 id=mine hidden></h2><div id=route class=chain></div><div class=cue><h2 id=promptText></h2><div id=burst aria-hidden=true></div></div>
+<div id=results></div>
+<div class=search data-icon=search><input id=query type=search aria-label="Search catalog" autocomplete=off><button id=choices class=primary data-icon=list>Connections</button></div>
+<div role=status id=message></div><section id=comparison hidden><h2 id=bestLabel></h2><div id=bestRoute class=chain></div></section>
+<div class=actions><button id=undo data-icon=undo>Undo</button><button id=hint data-icon=bulb>Hint</button><button id=quit data-icon=flag>Give up</button></div>
+<button hidden id=next class="box">Play again</button></div></main><dialog><button aria-label=Close onclick="this.parentNode.close()">×</button><div id=content></div></dialog>
+<script src="data.js?v=14"></script><script src="tv.js?v=18"></script><script src="config.js"></script><script src="game.js?v=1.14"></script><script src="live.js?v=1.13"></script></html>
